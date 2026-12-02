@@ -8,6 +8,11 @@ breaking changes.
 
 ## [Unreleased]
 
+### Changed
+
+- Updated the pinned Trivy scanner for CI and daily security monitoring to
+  v0.77.0. The scan and notification policies are unchanged.
+
 ## [v0.2.0-beta.5] - 2026-11-27
 
 ### Added
